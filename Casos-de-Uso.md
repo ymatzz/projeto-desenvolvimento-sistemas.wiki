@@ -1,3 +1,24 @@
 # Casos de Uso
 
 ## Definição dos casos de uso
+
+### Emitir senha
+
+Um cliente deve poder emitir uma senha de atendimento.
+O sistema retorna uma senha para o cliente.
+
+### Acompanhar situação da senha
+
+Um cliente deve poder consultar a situação da senha (em que posição está para ser chamado).
+
+### Consultar clientes pendentes
+
+Um atendente pode consultar os clientes que estão aguardando.
+
+### Chamar cliente
+
+Um atendente pode chamar a senha do cliente alterando sua situação.
+
+### Verificar estatísticas
+
+O administrador pode verificar estatísticas do sistema
