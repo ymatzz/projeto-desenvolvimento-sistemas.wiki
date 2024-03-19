@@ -1,5 +1,3 @@
-# Casos de Uso
-
 ## Definição dos casos de uso
 
 ### Emitir senha
@@ -25,4 +23,6 @@ Um atendente pode chamar a senha do cliente alterando sua situação.
 
 ### Verificar estatísticas
 
-O administrador pode verificar estatísticas do sistema
+O administrador pode verificar estatísticas do sistema.
+
+## Diagrama de caso de uso
