@@ -11,6 +11,10 @@ O sistema retorna uma senha para o cliente.
 
 Um cliente deve poder consultar a situação da senha (em que posição está para ser chamado).
 
+### Logar no sistema
+
+Um atendente ou um administrador pode logar no sistema.
+
 ### Consultar clientes pendentes
 
 Um atendente pode consultar os clientes que estão aguardando.
