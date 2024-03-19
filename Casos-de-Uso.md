@@ -26,4 +26,5 @@ Um atendente pode chamar a senha do cliente alterando sua situação.
 O administrador pode verificar estatísticas do sistema.
 
 ## Diagrama de caso de uso
-![diagrama de caso de uso](https://github.com/ymatzz/projeto-desenvolvimento-sistemas/assets/143008278/816981d0-a71d-4b6d-859e-cf314092f1e8)
+
+![diagrama_de_caso_de_uso](https://github.com/ymatzz/projeto-desenvolvimento-sistemas/assets/143008278/01441013-2455-4566-869e-8ce8ccdb18c6)
