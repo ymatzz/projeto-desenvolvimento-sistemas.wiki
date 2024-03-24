@@ -1,0 +1,24 @@
+# Identificador
+ CU01-TG2
+
+# Nome
+Caso de Uso para Atribuição de Senhas
+
+
+# Atores
+Administrador, atendente e paciente
+
+
+# Sumário/Descrição
+Gerenciamento de senhas visando praticidade e eficiência no atendimento clínico
+
+
+# Pré-condição
+Administrador e atendente logado no sistema
+
+# Pós-condição
+Após a assistência médica, o prestador de serviço (atendente) deve encerrar o registro do paciente, finalizando a consulta na aplicação web
+
+
+# Fluxo Principal
+Paciente inicia o processo de triagem emitindo uma senha na aplicação web. Posteriormente, o atendente irá administrar a senha cadastrada, sinalizando ao paciente na aplicação web o momento em que irá começar sua consulta, sendo assim, o administrador irá realizar a análise de estatísticas dos códigos emitidos simultâneamente.
