@@ -22,4 +22,4 @@ Após a assistência médica, o prestador de serviço (atendente) deve encerrar 
 
 
 ## Fluxo Principal
-Paciente inicia o processo de triagem emitindo uma senha na aplicação web. Posteriormente, o atendente irá administrar a senha cadastrada, sinalizando ao paciente na aplicação web o momento em que irá começar sua consulta, sendo assim, o administrador irá realizar a análise de estatísticas dos códigos emitidos simultâneamente.
+Paciente inicia o processo de triagem emitindo uma senha na aplicação web. Posteriormente, o atendente irá administrar a senha cadastrada, sinalizando ao paciente na aplicação web o momento em que irá começar sua consulta. Contudo, o administrador irá realizar a análise de estatísticas dos códigos emitidos simultâneamente.
