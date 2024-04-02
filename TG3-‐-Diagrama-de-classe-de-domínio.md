@@ -20,4 +20,5 @@ Após a assistência médica, o prestador de serviço (atendente) deve encerrar 
 Paciente inicia o processo de triagem emitindo uma senha na aplicação web. Posteriormente, o atendente irá administrar a senha cadastrada, sinalizando no sistema diretamente ao paciente o momento em que irá começar o exame médico. Contudo, o administrador irá realizar a análise de estatísticas dos códigos emitidos simultâneamente, a fim de evitar falhas, e erros no processamento de dados.
 
 
-![image](https://github.com/ymatzz/projeto-desenvolvimento-sistemas/assets/80480903/89dd62ca-09cc-4683-bfdf-baa9b0590f03)
+![diagrama de classe de dominio](https://github.com/ymatzz/projeto-desenvolvimento-sistemas/assets/143008278/1adc4fce-7621-47c6-aa39-73523b90ae82)
+
